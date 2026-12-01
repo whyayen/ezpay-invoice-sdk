@@ -10,7 +10,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'rest-client', '~> 2.1.0'
   spec.add_dependency 'hashie', '~> 5.0.0'
-  spec.add_dependency 'addressable', '~> 2.9'
+  spec.add_dependency 'addressable', '~> 2.9', '>= 2.9.1'
   spec.add_dependency 'activesupport', '>= 8.0.5.2'
 
   spec.summary       = %q{The unofficial Ezpay invoice ruby SDK.}

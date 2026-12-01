@@ -25,6 +25,8 @@ Ruby SDK for Ezpay Invoice.
 
 ## Installation
 
+Ezpay Invoice SDK 0.1.0 requires Ruby 3.2 or later and Active Support 8.0.5.2 or later. If you use Rails, your application must use a Rails version that meets this Active Support requirement.
+
 Add this line to your application's Gemfile:
 
 ```ruby
