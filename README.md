@@ -1,6 +1,8 @@
 # Ezpay Invoice SDK (Unofficial)
 [![Gem Version](https://badge.fury.io/rb/ezpay-invoice.svg)](http://badge.fury.io/rb/ezpay-invoice)
 
+繁體中文 | [English](README_en.md)
+
 Ruby SDK for Ezpay Invoice.
 
 ## Table of Contents
@@ -27,21 +29,23 @@ Ruby SDK for Ezpay Invoice.
 
 Ezpay Invoice SDK 0.1.0 requires Ruby 3.2 or later and Active Support 8.0.5.2 or later. If you use Rails, your application must use a Rails version that meets this Active Support requirement.
 
-Add this line to your application's Gemfile:
+Ezpay Invoice SDK 0.1.0 需要 Ruby 3.2 以上與 Active Support 8.0.5.2 以上。如果使用 Rails，專案的 Rails 版本必須符合此 Active Support 的需求。
+
+將下列內容加入應用程式的 Gemfile（Add this line to your application's Gemfile）：
 
 ```ruby
 gem 'ezpay-invoice'
 ```
 
-And then execute:
+接著執行（And then execute）：
 
     $ bundle install
 
-Or install it yourself as:
+或自行安裝（Or install it yourself as）：
 
     $ gem install ezpay-invoice
 
-Access the library in Ruby:
+在 Ruby 中載入（Access the library in Ruby）：
 ```ruby
 require 'ezpay-invoice'
 ```
@@ -119,7 +123,7 @@ store2 = EzpayInvoice::Client.new({
 
 非定義的欄位，自行填入會遭到忽略，例如：
 ```ruby
-client.issue_invoice({ a: 'x' })
+client.invoice_issue({ a: 'x' })
 ```
 此時 `a` 欄位並不會被送到 API，因此如果 API 改版，有新增或修改欄位時，就需要更新此 package 所定義的欄位。
 
@@ -217,7 +221,7 @@ response.result
 ```
 
 ### Invoice Invalid
-`invoice_valid` 作廢發票
+`invoice_invalid` 作廢發票
 
 | 欄位 | 型別 | 用途 | 預設 | 必填 |
 | :--- | :--- | :--- | :--- | :---: |
@@ -361,7 +365,7 @@ response.result
 
 ```ruby
 begin
-  client.inovice_issue(payload)
+  client.invoice_issue(payload)
 rescue EzpayInvoice::EzpayResponseError => e
   puts e.status
   puts e.message
