@@ -10,14 +10,14 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'rest-client', '~> 2.1.0'
   spec.add_dependency 'hashie', '~> 5.0.0'
-  spec.add_dependency 'addressable', '~> 2.8.0'
-  spec.add_dependency 'activesupport', ['>= 5.0.0', '<= 7.0.1']
+  spec.add_dependency 'addressable', '~> 2.9'
+  spec.add_dependency 'activesupport', '>= 8.0.5.2'
 
   spec.summary       = %q{The unofficial Ezpay invoice ruby SDK.}
   spec.description   = %q{The package would be able to issue invoice, invalid invoice on Ezpay}
   spec.homepage      = "https://github.com/whyayen/ezpay-invoice-sdk"
   spec.license       = "MIT"
-  spec.required_ruby_version = Gem::Requirement.new(">= 2.3.0")
+  spec.required_ruby_version = Gem::Requirement.new(">= 3.2.0")
 
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["source_code_uri"] = "https://github.com/whyayen/ezpay-invoice-sdk"
